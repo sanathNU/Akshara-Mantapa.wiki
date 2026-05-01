@@ -1,6 +1,4 @@
 
-# Address Format
-
 Akshara-Mantapa pages can be reached through an address. An address identifies exactly one page in the library, and the same address will always generate the same page.
 
 The project supports two address forms:
